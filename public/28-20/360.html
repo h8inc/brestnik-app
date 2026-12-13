@@ -17,6 +17,10 @@
     border:1px solid var(--line); border-radius:10px; padding:10px 14px; max-width:420px; }
   .card h1 { margin:0; font-size:16px; font-weight:650; }
   .card p { margin:2px 0 0; font-size:13px; color:rgba(255,255,255,.82); }
+  .sits { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .sits a { font-size:12px; color:#fff; text-decoration:none; border:1px solid var(--line); border-radius:999px;
+    padding:4px 10px; }
+  .sits a[aria-current="page"] { background:#fff; color:var(--ink); }
   .tools { pointer-events:auto; display:flex; gap:8px; }
   button { font:inherit; color:#fff; background:var(--veil); border:1px solid var(--line); border-radius:999px;
     min-width:44px; height:44px; padding:0 14px; cursor:pointer; backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); }
@@ -56,7 +60,7 @@
 <div id="err"><p>Браузърът не може да покаже панорамата (няма WebGL).<br>Снимките са в папката <code>assets/</code>.</p></div>
 
 <div class="top">
-  <div class="card"><h1 id="t"></h1><p id="w"></p></div>
+  <div class="card"><h1 id="t"></h1><p id="w"></p><nav class="sits"><a href="360.html" aria-current="page">6 къщи</a><a href="360-3k1p.html">4х3-апартаментни със собствени стълби+1 къща</a><a href="360-2bl.html">2 блока, 12 апартамента със собствени стълби</a></nav></div>
   <div class="tools">
     <a class="back" href="index.html">← Имотът</a>
     <button id="spin" aria-pressed="true" title="Бавно въртене">⟳</button>
@@ -77,7 +81,7 @@
 </div>
 
 <script>
-const SCENES = [{"id": "k6-vhod", "title": "От пътя", "when": "сутрин", "where": "в устието на алеята откъм път 27.146, с поглед по нея", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-vhod-4096.jpg", "8192": "assets/pano-k6-vhod-8192.jpg"}}, {"id": "k6-aleya", "title": "Пред входа", "when": "сутрин", "where": "на алеята пред къща 2, с лице към входа", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-aleya-4096.jpg", "8192": "assets/pano-k6-aleya-8192.jpg"}}, {"id": "k6-dvor", "title": "Дворът", "when": "следобед", "where": "в средата на двора на къща 2, с лице към къщата", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-dvor-4096.jpg", "8192": "assets/pano-k6-dvor-8192.jpg"}}, {"id": "k6-kraina", "title": "Крайната къща", "when": "следобед", "where": "в двора на крайната къща откъм пътя, до свободната ѝ стена", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-kraina-4096.jpg", "8192": "assets/pano-k6-kraina-8192.jpg"}}, {"id": "k6-dano", "title": "Дъното", "when": "следобед", "where": "на обръщалото в дъното, с поглед назад по реда", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-dano-4096.jpg", "8192": "assets/pano-k6-dano-8192.jpg"}}, {"id": "k6-pokriv", "title": "Покривът", "when": "следобед", "where": "на покривната тераса на къща 2, пред перголата, към Родопите", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-pokriv-4096.jpg", "8192": "assets/pano-k6-pokriv-8192.jpg"}}];
+const SCENES = [{"id": "k6-vhod", "key": "k6", "title": "От пътя", "when": "сутрин", "where": "в устието на алеята откъм път 27.146, с поглед по нея", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-vhod-4096.jpg", "8192": "assets/pano-k6-vhod-8192.jpg"}}, {"id": "k6-aleya", "key": "k6", "title": "Пред входа", "when": "сутрин", "where": "на алеята пред втората сграда, с лице към входа", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-aleya-4096.jpg", "8192": "assets/pano-k6-aleya-8192.jpg"}}, {"id": "k6-dvor", "key": "k6", "title": "Дворът", "when": "следобед", "where": "в двора на втората сграда, с лице към нея", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-dvor-4096.jpg", "8192": "assets/pano-k6-dvor-8192.jpg"}}, {"id": "k6-kraina", "key": "k6", "title": "Крайният двор", "when": "следобед", "where": "в двора на крайната сграда откъм пътя, до свободната ѝ стена", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-kraina-4096.jpg", "8192": "assets/pano-k6-kraina-8192.jpg"}}, {"id": "k6-dano", "key": "k6", "title": "Дъното", "when": "следобед", "where": "на обръщалото в дъното, с поглед назад по реда", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-dano-4096.jpg", "8192": "assets/pano-k6-dano-8192.jpg"}}, {"id": "k6-pokriv", "key": "k6", "title": "Покривът", "when": "следобед", "where": "на покривната тераса на втората сграда, към Родопите", "situation": "6 къщи", "files": {"4096": "assets/pano-k6-pokriv-4096.jpg", "8192": "assets/pano-k6-pokriv-8192.jpg"}}];
 const cv = document.getElementById('v');
 const gl = cv.getContext('webgl', {antialias:false, preserveDrawingBuffer:false})
         || cv.getContext('experimental-webgl');

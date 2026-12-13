@@ -21,15 +21,17 @@
 | `karta.html` | живата карта: имотът, УПИ-то, отстоянията, разстоянията |
 | `3d.html` | 3D на района с истински терен |
 | `zhilishta.html` | кликаемият план: сграда → жилища → листове |
-| `360.html` | обиколка 360° на „6 къщи“: шест точки около реда, снимките се теглят сцена по сцена (4096 px, 8192 на голям екран) |
+| `360.html`, `360-3k1p.html`, `360-2bl.html` | обиколки 360°: „6 къщи“, 3П+К със собствени стълби, 2 блока — по шест точки, снимките се теглят сцена по сцена (4096 px, 8192 на голям екран) |
 | `assets/` | копия на листовете и рендерите, смалени, с ASCII имена |
 
 Файлове:
 
 | файл | размер |
 |---|---|
-| `360.html` | 15 KB |
-| `3d.html` | 59 KB |
+| `360-2bl.html` | 16 KB |
+| `360-3k1p.html` | 16 KB |
+| `360.html` | 16 KB |
+| `3d.html` | 83 KB |
 | `assets/13v-apartament-3d-plan.jpg` | 112 KB |
 | `assets/13v-apartament-3d.jpg` | 139 KB |
 | `assets/13v-apartament.svg` | 47 KB |
@@ -74,6 +76,30 @@
 | `assets/k7-situatsia-3d-vhod.jpg` | 107 KB |
 | `assets/k7-situatsia.svg` | 55 KB |
 | `assets/kade-e.svg` | 499 KB |
+| `assets/pano-2bl-gradina-4096.jpg` | 1633 KB |
+| `assets/pano-2bl-gradina-8192.jpg` | 5498 KB |
+| `assets/pano-2bl-gradina2-4096.jpg` | 1605 KB |
+| `assets/pano-2bl-gradina2-8192.jpg` | 5421 KB |
+| `assets/pano-2bl-mezhdu-4096.jpg` | 1662 KB |
+| `assets/pano-2bl-mezhdu-8192.jpg` | 5745 KB |
+| `assets/pano-2bl-pokriv-4096.jpg` | 893 KB |
+| `assets/pano-2bl-pokriv-8192.jpg` | 2957 KB |
+| `assets/pano-2bl-ulitsa-4096.jpg` | 1886 KB |
+| `assets/pano-2bl-ulitsa-8192.jpg` | 6281 KB |
+| `assets/pano-2bl-vhod-4096.jpg` | 1470 KB |
+| `assets/pano-2bl-vhod-8192.jpg` | 4978 KB |
+| `assets/pano-3k1p-aleya-4096.jpg` | 1674 KB |
+| `assets/pano-3k1p-aleya-8192.jpg` | 5660 KB |
+| `assets/pano-3k1p-dano-4096.jpg` | 1441 KB |
+| `assets/pano-3k1p-dano-8192.jpg` | 4931 KB |
+| `assets/pano-3k1p-dvor-4096.jpg` | 1801 KB |
+| `assets/pano-3k1p-dvor-8192.jpg` | 5871 KB |
+| `assets/pano-3k1p-kraina-4096.jpg` | 1663 KB |
+| `assets/pano-3k1p-kraina-8192.jpg` | 5527 KB |
+| `assets/pano-3k1p-pokriv-4096.jpg` | 914 KB |
+| `assets/pano-3k1p-pokriv-8192.jpg` | 3052 KB |
+| `assets/pano-3k1p-vhod-4096.jpg` | 1642 KB |
+| `assets/pano-3k1p-vhod-8192.jpg` | 5548 KB |
 | `assets/pano-k6-aleya-4096.jpg` | 1698 KB |
 | `assets/pano-k6-aleya-8192.jpg` | 5745 KB |
 | `assets/pano-k6-dano-4096.jpg` | 1507 KB |
