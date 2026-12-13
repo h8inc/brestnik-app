@@ -17,16 +17,18 @@
 
 | | |
 |---|---|
-| `index.html` | водещата картина, числата и трите врати |
+| `index.html` | водещата картина, числата и вратите |
 | `karta.html` | живата карта: имотът, УПИ-то, отстоянията, разстоянията |
 | `3d.html` | 3D на района с истински терен |
 | `zhilishta.html` | кликаемият план: сграда → жилища → листове |
+| `360.html` | обиколка 360° на „6 къщи“: шест точки около реда, снимките се теглят сцена по сцена (4096 px, 8192 на голям екран) |
 | `assets/` | копия на листовете и рендерите, смалени, с ASCII имена |
 
 Файлове:
 
 | файл | размер |
 |---|---|
+| `360.html` | 15 KB |
 | `3d.html` | 59 KB |
 | `assets/13v-apartament-3d-plan.jpg` | 112 KB |
 | `assets/13v-apartament-3d.jpg` | 139 KB |
@@ -72,6 +74,18 @@
 | `assets/k7-situatsia-3d-vhod.jpg` | 107 KB |
 | `assets/k7-situatsia.svg` | 55 KB |
 | `assets/kade-e.svg` | 499 KB |
+| `assets/pano-k6-aleya-4096.jpg` | 1698 KB |
+| `assets/pano-k6-aleya-8192.jpg` | 5745 KB |
+| `assets/pano-k6-dano-4096.jpg` | 1507 KB |
+| `assets/pano-k6-dano-8192.jpg` | 5138 KB |
+| `assets/pano-k6-dvor-4096.jpg` | 1997 KB |
+| `assets/pano-k6-dvor-8192.jpg` | 6716 KB |
+| `assets/pano-k6-kraina-4096.jpg` | 1816 KB |
+| `assets/pano-k6-kraina-8192.jpg` | 6192 KB |
+| `assets/pano-k6-pokriv-4096.jpg` | 900 KB |
+| `assets/pano-k6-pokriv-8192.jpg` | 2956 KB |
+| `assets/pano-k6-vhod-4096.jpg` | 1735 KB |
+| `assets/pano-k6-vhod-8192.jpg` | 5994 KB |
 | `assets/profil-teren.svg` | 23 KB |
 | `assets/teren.svg` | 728 KB |
 | `index.html` | 8 KB |
@@ -88,4 +102,5 @@
 ## Какво иска мрежа
 
 Двете карти теглят плочки от OpenFreeMap, AWS Terrain Tiles и EOX. Листовете и
-рендерите са в пакета и се отварят без мрежа.
+рендерите са в пакета и се отварят без мрежа. `360.html` иска сървър (Chrome не пуска
+локален файл в WebGL); на сайта това е даденост.
