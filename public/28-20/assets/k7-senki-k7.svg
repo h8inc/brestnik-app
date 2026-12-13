@@ -1,0 +1,380 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1398" height="1251" viewBox="0 0 1398 1251">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+<text x="60.0" y="44.0" font-size="19" fill="#141414" text-anchor="start" font-weight="800">7 редови къщи по 200 м² · сенки и слънце</text>
+<text x="60.0" y="66.0" font-size="11.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Сенките са на равен терен, в местно време. Алеята е горе (СИ), дворовете долу (ЗЮЗ), път 27.146 вляво, дъното вдясно — както на всички листове.</text>
+<clipPath id="panel0"><rect x="60.0" y="150.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel0)">
+<rect x="60.0" y="150.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="74.0" y="150.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="74.0" y="168.6" width="374.8" height="21.7" fill="#ececea"/>
+<polygon points="-122.6,282.7 105.0,205.8 149.6,205.8 149.6,282.4 -77.9,359.3 -122.6,359.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="-122.6,359.3 105.0,282.4 149.6,282.4 149.6,291.4 -77.9,368.3 -122.6,368.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="-77.9,282.7 149.6,205.8 194.2,205.8 194.2,282.4 -33.3,359.3 -77.9,359.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="-77.9,359.3 149.6,282.4 194.2,282.4 194.2,291.4 -33.3,368.3 -77.9,368.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="-33.3,282.7 194.2,205.8 238.9,205.8 238.9,282.4 11.3,359.3 -33.3,359.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="-33.3,359.3 194.2,282.4 238.9,282.4 238.9,291.4 11.3,368.3 -33.3,368.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="11.3,282.7 238.9,205.8 283.5,205.8 283.5,282.4 56.0,359.3 11.3,359.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="11.3,359.3 238.9,282.4 283.5,282.4 283.5,291.4 56.0,368.3 11.3,368.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="56.0,282.7 283.5,205.8 328.2,205.8 328.2,282.4 100.6,359.3 56.0,359.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="56.0,359.3 283.5,282.4 328.2,282.4 328.2,291.4 100.6,368.3 56.0,368.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="100.6,282.7 328.2,205.8 372.8,205.8 372.8,282.4 145.3,359.3 100.6,359.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="100.6,359.3 328.2,282.4 372.8,282.4 372.8,291.4 145.3,368.3 100.6,368.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="145.3,282.7 372.8,205.8 417.4,205.8 417.4,282.4 189.9,359.3 145.3,359.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="145.3,359.3 372.8,282.4 417.4,282.4 417.4,291.4 189.9,368.3 145.3,368.3" fill="#2f3733" opacity="0.26"/>
+<rect x="105.0" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="105.0" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="149.6" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="149.6" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="194.2" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="194.2" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="238.9" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="238.9" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="283.5" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="283.5" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="328.2" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="328.2" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="372.8" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="372.8" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="60.0" y="150.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="60.0" y="124.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">21 декември · 09:00</text>
+<text x="60.0" y="138.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънце 10° над хоризонта, азимут 135°</text>
+<line x1="414.7" y1="132.0" x2="395.8" y2="138.4" stroke="#b86b0c" stroke-width="1.6"/>
+<circle cx="414.7" cy="132.0" r="2.6" fill="#b86b0c"/>
+<clipPath id="panel1"><rect x="504.7" y="150.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel1)">
+<rect x="504.7" y="150.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="518.7" y="150.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="518.7" y="168.6" width="374.8" height="21.7" fill="#ececea"/>
+<polygon points="472.5,147.8 517.2,147.8 594.3,205.8 594.3,282.4 549.7,282.4 472.5,224.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="472.5,224.4 517.2,224.4 594.3,282.4 594.3,291.4 549.7,291.4 472.5,233.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="517.2,147.8 561.8,147.8 639.0,205.8 639.0,282.4 594.3,282.4 517.2,224.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="517.2,224.4 561.8,224.4 639.0,282.4 639.0,291.4 594.3,291.4 517.2,233.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="561.8,147.8 606.4,147.8 683.6,205.8 683.6,282.4 639.0,282.4 561.8,224.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="561.8,224.4 606.4,224.4 683.6,282.4 683.6,291.4 639.0,291.4 561.8,233.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="606.4,147.8 651.1,147.8 728.2,205.8 728.2,282.4 683.6,282.4 606.4,224.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="606.4,224.4 651.1,224.4 728.2,282.4 728.2,291.4 683.6,291.4 606.4,233.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="651.1,147.8 695.7,147.8 772.9,205.8 772.9,282.4 728.2,282.4 651.1,224.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="651.1,224.4 695.7,224.4 772.9,282.4 772.9,291.4 728.2,291.4 651.1,233.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="695.7,147.8 740.4,147.8 817.5,205.8 817.5,282.4 772.9,282.4 695.7,224.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="695.7,224.4 740.4,224.4 817.5,282.4 817.5,291.4 772.9,291.4 695.7,233.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="740.4,147.8 785.0,147.8 862.2,205.8 862.2,282.4 817.5,282.4 740.4,224.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="740.4,224.4 785.0,224.4 862.2,282.4 862.2,291.4 817.5,291.4 740.4,233.4" fill="#2f3733" opacity="0.26"/>
+<rect x="549.7" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="549.7" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="594.3" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="594.3" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="639.0" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="639.0" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="683.6" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="683.6" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="728.2" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="728.2" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="772.9" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="772.9" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="817.5" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="817.5" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="504.7" y="150.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="504.7" y="124.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">21 декември · 13:00</text>
+<text x="504.7" y="138.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънце 24° над хоризонта, азимут 190°</text>
+<line x1="859.5" y1="132.0" x2="843.5" y2="120.0" stroke="#b86b0c" stroke-width="1.6"/>
+<circle cx="859.5" cy="132.0" r="2.6" fill="#b86b0c"/>
+<clipPath id="panel2"><rect x="949.5" y="150.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel2)">
+<rect x="949.5" y="150.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="963.4" y="150.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="963.4" y="168.6" width="374.8" height="21.7" fill="#ececea"/>
+<rect x="994.4" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="994.4" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1039.1" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1039.1" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1083.7" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1083.7" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1128.3" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1128.3" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1173.0" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1173.0" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1217.6" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1217.6" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1262.3" y="205.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1262.3" y="282.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="949.5" y="150.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="949.5" y="124.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">21 декември · 17:00</text>
+<text x="949.5" y="138.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънцето е под хоризонта</text>
+<clipPath id="panel3"><rect x="60.0" y="392.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel3)">
+<rect x="60.0" y="392.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="74.0" y="392.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="74.0" y="410.6" width="374.8" height="21.7" fill="#ececea"/>
+<polygon points="36.7,496.8 105.0,447.8 149.6,447.8 149.6,524.4 81.4,573.3 36.7,573.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="36.7,573.3 105.0,524.4 149.6,524.4 149.6,533.4 81.4,582.3 36.7,582.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="81.4,496.8 149.6,447.8 194.2,447.8 194.2,524.4 126.0,573.3 81.4,573.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="81.4,573.3 149.6,524.4 194.2,524.4 194.2,533.4 126.0,582.3 81.4,582.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="126.0,496.8 194.2,447.8 238.9,447.8 238.9,524.4 170.7,573.3 126.0,573.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="126.0,573.3 194.2,524.4 238.9,524.4 238.9,533.4 170.7,582.3 126.0,582.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="170.7,496.8 238.9,447.8 283.5,447.8 283.5,524.4 215.3,573.3 170.7,573.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="170.7,573.3 238.9,524.4 283.5,524.4 283.5,533.4 215.3,582.3 170.7,582.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="215.3,496.8 283.5,447.8 328.2,447.8 328.2,524.4 259.9,573.3 215.3,573.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="215.3,573.3 283.5,524.4 328.2,524.4 328.2,533.4 259.9,582.3 215.3,582.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="259.9,496.8 328.2,447.8 372.8,447.8 372.8,524.4 304.6,573.3 259.9,573.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="259.9,573.3 328.2,524.4 372.8,524.4 372.8,533.4 304.6,582.3 259.9,582.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="304.6,496.8 372.8,447.8 417.4,447.8 417.4,524.4 349.2,573.3 304.6,573.3" fill="#2f3733" opacity="0.26"/>
+<polygon points="304.6,573.3 372.8,524.4 417.4,524.4 417.4,533.4 349.2,582.3 304.6,582.3" fill="#2f3733" opacity="0.26"/>
+<rect x="105.0" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="105.0" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="149.6" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="149.6" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="194.2" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="194.2" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="238.9" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="238.9" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="283.5" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="283.5" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="328.2" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="328.2" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="372.8" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="372.8" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="60.0" y="392.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="60.0" y="366.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">20 март · 09:00</text>
+<text x="60.0" y="380.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънце 27° над хоризонта, азимут 118°</text>
+<line x1="414.7" y1="374.0" x2="398.5" y2="385.7" stroke="#b86b0c" stroke-width="1.6"/>
+<circle cx="414.7" cy="374.0" r="2.6" fill="#b86b0c"/>
+<clipPath id="panel4"><rect x="504.7" y="392.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel4)">
+<rect x="504.7" y="392.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="518.7" y="392.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="518.7" y="410.6" width="374.8" height="21.7" fill="#ececea"/>
+<polygon points="518.6,423.3 563.2,423.3 594.3,447.8 594.3,524.4 549.7,524.4 518.6,499.9" fill="#2f3733" opacity="0.26"/>
+<polygon points="518.6,499.9 563.2,499.9 594.3,524.4 594.3,533.4 549.7,533.4 518.6,508.8" fill="#2f3733" opacity="0.26"/>
+<polygon points="563.2,423.3 607.8,423.3 639.0,447.8 639.0,524.4 594.3,524.4 563.2,499.9" fill="#2f3733" opacity="0.26"/>
+<polygon points="563.2,499.9 607.8,499.9 639.0,524.4 639.0,533.4 594.3,533.4 563.2,508.8" fill="#2f3733" opacity="0.26"/>
+<polygon points="607.8,423.3 652.5,423.3 683.6,447.8 683.6,524.4 639.0,524.4 607.8,499.9" fill="#2f3733" opacity="0.26"/>
+<polygon points="607.8,499.9 652.5,499.9 683.6,524.4 683.6,533.4 639.0,533.4 607.8,508.8" fill="#2f3733" opacity="0.26"/>
+<polygon points="652.5,423.3 697.1,423.3 728.2,447.8 728.2,524.4 683.6,524.4 652.5,499.9" fill="#2f3733" opacity="0.26"/>
+<polygon points="652.5,499.9 697.1,499.9 728.2,524.4 728.2,533.4 683.6,533.4 652.5,508.8" fill="#2f3733" opacity="0.26"/>
+<polygon points="697.1,423.3 741.8,423.3 772.9,447.8 772.9,524.4 728.2,524.4 697.1,499.9" fill="#2f3733" opacity="0.26"/>
+<polygon points="697.1,499.9 741.8,499.9 772.9,524.4 772.9,533.4 728.2,533.4 697.1,508.8" fill="#2f3733" opacity="0.26"/>
+<polygon points="741.8,423.3 786.4,423.3 817.5,447.8 817.5,524.4 772.9,524.4 741.8,499.9" fill="#2f3733" opacity="0.26"/>
+<polygon points="741.8,499.9 786.4,499.9 817.5,524.4 817.5,533.4 772.9,533.4 741.8,508.8" fill="#2f3733" opacity="0.26"/>
+<polygon points="786.4,423.3 831.0,423.3 862.2,447.8 862.2,524.4 817.5,524.4 786.4,499.9" fill="#2f3733" opacity="0.26"/>
+<polygon points="786.4,499.9 831.0,499.9 862.2,524.4 862.2,533.4 817.5,533.4 786.4,508.8" fill="#2f3733" opacity="0.26"/>
+<rect x="549.7" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="549.7" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="594.3" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="594.3" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="639.0" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="639.0" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="683.6" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="683.6" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="728.2" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="728.2" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="772.9" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="772.9" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="817.5" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="817.5" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="504.7" y="392.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="504.7" y="366.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">20 март · 13:00</text>
+<text x="504.7" y="380.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънце 47° над хоризонта, азимут 192°</text>
+<line x1="859.5" y1="374.0" x2="843.8" y2="361.6" stroke="#b86b0c" stroke-width="1.6"/>
+<circle cx="859.5" cy="374.0" r="2.6" fill="#b86b0c"/>
+<clipPath id="panel5"><rect x="949.5" y="392.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel5)">
+<rect x="949.5" y="392.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="963.4" y="392.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="963.4" y="410.6" width="374.8" height="21.7" fill="#ececea"/>
+<polygon points="994.4,447.8 1023.3,303.4 1068.0,303.4 1068.0,380.0 1039.1,524.4 994.4,524.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="994.4,524.4 1023.3,380.0 1068.0,380.0 1068.0,389.0 1039.1,533.4 994.4,533.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1039.1,447.8 1068.0,303.4 1112.6,303.4 1112.6,380.0 1083.7,524.4 1039.1,524.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1039.1,524.4 1068.0,380.0 1112.6,380.0 1112.6,389.0 1083.7,533.4 1039.1,533.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1083.7,447.8 1112.6,303.4 1157.3,303.4 1157.3,380.0 1128.3,524.4 1083.7,524.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1083.7,524.4 1112.6,380.0 1157.3,380.0 1157.3,389.0 1128.3,533.4 1083.7,533.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1128.3,447.8 1157.3,303.4 1201.9,303.4 1201.9,380.0 1173.0,524.4 1128.3,524.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1128.3,524.4 1157.3,380.0 1201.9,380.0 1201.9,389.0 1173.0,533.4 1128.3,533.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1173.0,447.8 1201.9,303.4 1246.5,303.4 1246.5,380.0 1217.6,524.4 1173.0,524.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1173.0,524.4 1201.9,380.0 1246.5,380.0 1246.5,389.0 1217.6,533.4 1173.0,533.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1217.6,447.8 1246.5,303.4 1291.2,303.4 1291.2,380.0 1262.3,524.4 1217.6,524.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1217.6,524.4 1246.5,380.0 1291.2,380.0 1291.2,389.0 1262.3,533.4 1217.6,533.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1262.3,447.8 1291.2,303.4 1335.8,303.4 1335.8,380.0 1306.9,524.4 1262.3,524.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1262.3,524.4 1291.2,380.0 1335.8,380.0 1335.8,389.0 1306.9,533.4 1262.3,533.4" fill="#2f3733" opacity="0.26"/>
+<rect x="994.4" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="994.4" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1039.1" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1039.1" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1083.7" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1083.7" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1128.3" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1128.3" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1173.0" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1173.0" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1217.6" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1217.6" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1262.3" y="447.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1262.3" y="524.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="949.5" y="392.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="949.5" y="366.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">20 март · 17:00</text>
+<text x="949.5" y="380.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънце 16° над хоризонта, азимут 255°</text>
+<line x1="1304.2" y1="374.0" x2="1308.1" y2="354.4" stroke="#b86b0c" stroke-width="1.6"/>
+<circle cx="1304.2" cy="374.0" r="2.6" fill="#b86b0c"/>
+<clipPath id="panel6"><rect x="60.0" y="634.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel6)">
+<rect x="60.0" y="634.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="74.0" y="634.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="74.0" y="652.6" width="374.8" height="21.7" fill="#ececea"/>
+<polygon points="78.6,749.7 105.0,689.8 149.6,689.8 149.6,766.4 123.3,826.2 78.6,826.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="78.6,826.2 105.0,766.4 149.6,766.4 149.6,775.4 123.3,835.2 78.6,835.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="123.3,749.7 149.6,689.8 194.2,689.8 194.2,766.4 167.9,826.2 123.3,826.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="123.3,826.2 149.6,766.4 194.2,766.4 194.2,775.4 167.9,835.2 123.3,835.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="167.9,749.7 194.2,689.8 238.9,689.8 238.9,766.4 212.6,826.2 167.9,826.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="167.9,826.2 194.2,766.4 238.9,766.4 238.9,775.4 212.6,835.2 167.9,835.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="212.6,749.7 238.9,689.8 283.5,689.8 283.5,766.4 257.2,826.2 212.6,826.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="212.6,826.2 238.9,766.4 283.5,766.4 283.5,775.4 257.2,835.2 212.6,835.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="257.2,749.7 283.5,689.8 328.2,689.8 328.2,766.4 301.8,826.2 257.2,826.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="257.2,826.2 283.5,766.4 328.2,766.4 328.2,775.4 301.8,835.2 257.2,835.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="301.8,749.7 328.2,689.8 372.8,689.8 372.8,766.4 346.5,826.2 301.8,826.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="301.8,826.2 328.2,766.4 372.8,766.4 372.8,775.4 346.5,835.2 301.8,835.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="346.5,749.7 372.8,689.8 417.4,689.8 417.4,766.4 391.1,826.2 346.5,826.2" fill="#2f3733" opacity="0.26"/>
+<polygon points="346.5,826.2 372.8,766.4 417.4,766.4 417.4,775.4 391.1,835.2 346.5,835.2" fill="#2f3733" opacity="0.26"/>
+<rect x="105.0" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="105.0" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="149.6" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="149.6" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="194.2" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="194.2" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="238.9" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="238.9" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="283.5" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="283.5" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="328.2" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="328.2" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="372.8" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="372.8" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="60.0" y="634.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="60.0" y="608.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">21 юни · 09:00</text>
+<text x="60.0" y="622.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънце 33° над хоризонта, азимут 87°</text>
+<line x1="414.7" y1="616.0" x2="406.7" y2="634.3" stroke="#b86b0c" stroke-width="1.6"/>
+<circle cx="414.7" cy="616.0" r="2.6" fill="#b86b0c"/>
+<clipPath id="panel7"><rect x="504.7" y="634.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel7)">
+<rect x="504.7" y="634.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="518.7" y="634.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="518.7" y="652.6" width="374.8" height="21.7" fill="#ececea"/>
+<polygon points="535.0,687.1 579.7,687.1 594.3,689.8 594.3,766.4 549.7,766.4 535.0,763.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="535.0,763.6 579.7,763.6 594.3,766.4 594.3,775.4 549.7,775.4 535.0,772.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="579.7,687.1 624.3,687.1 639.0,689.8 639.0,766.4 594.3,766.4 579.7,763.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="579.7,763.6 624.3,763.6 639.0,766.4 639.0,775.4 594.3,775.4 579.7,772.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="624.3,687.1 669.0,687.1 683.6,689.8 683.6,766.4 639.0,766.4 624.3,763.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="624.3,763.6 669.0,763.6 683.6,766.4 683.6,775.4 639.0,775.4 624.3,772.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="669.0,687.1 713.6,687.1 728.2,689.8 728.2,766.4 683.6,766.4 669.0,763.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="669.0,763.6 713.6,763.6 728.2,766.4 728.2,775.4 683.6,775.4 669.0,772.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="713.6,687.1 758.2,687.1 772.9,689.8 772.9,766.4 728.2,766.4 713.6,763.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="713.6,763.6 758.2,763.6 772.9,766.4 772.9,775.4 728.2,775.4 713.6,772.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="758.2,687.1 802.9,687.1 817.5,689.8 817.5,766.4 772.9,766.4 758.2,763.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="758.2,763.6 802.9,763.6 817.5,766.4 817.5,775.4 772.9,775.4 758.2,772.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="802.9,687.1 847.5,687.1 862.2,689.8 862.2,766.4 817.5,766.4 802.9,763.6" fill="#2f3733" opacity="0.26"/>
+<polygon points="802.9,763.6 847.5,763.6 862.2,766.4 862.2,775.4 817.5,775.4 802.9,772.6" fill="#2f3733" opacity="0.26"/>
+<rect x="549.7" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="549.7" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="594.3" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="594.3" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="639.0" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="639.0" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="683.6" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="683.6" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="728.2" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="728.2" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="772.9" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="772.9" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="817.5" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="817.5" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="504.7" y="634.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="504.7" y="608.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">21 юни · 13:00</text>
+<text x="504.7" y="622.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънце 71° над хоризонта, азимут 164°</text>
+<line x1="859.5" y1="616.0" x2="839.8" y2="612.3" stroke="#b86b0c" stroke-width="1.6"/>
+<circle cx="859.5" cy="616.0" r="2.6" fill="#b86b0c"/>
+<clipPath id="panel8"><rect x="949.5" y="634.0" width="388.7" height="178.0"/></clipPath>
+<g clip-path="url(#panel8)">
+<rect x="949.5" y="634.0" width="388.7" height="178.0" fill="#f4f7f1"/>
+<rect x="963.4" y="634.0" width="374.8" height="177.9" fill="none" stroke="#141414" stroke-width="1.1"/>
+<rect x="963.4" y="652.6" width="374.8" height="21.7" fill="#ececea"/>
+<polygon points="994.4,689.8 1012.3,645.0 1056.9,645.0 1056.9,721.6 1039.1,766.4 994.4,766.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="994.4,766.4 1012.3,721.6 1056.9,721.6 1056.9,730.6 1039.1,775.4 994.4,775.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1039.1,689.8 1056.9,645.0 1101.5,645.0 1101.5,721.6 1083.7,766.4 1039.1,766.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1039.1,766.4 1056.9,721.6 1101.5,721.6 1101.5,730.6 1083.7,775.4 1039.1,775.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1083.7,689.8 1101.5,645.0 1146.2,645.0 1146.2,721.6 1128.3,766.4 1083.7,766.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1083.7,766.4 1101.5,721.6 1146.2,721.6 1146.2,730.6 1128.3,775.4 1083.7,775.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1128.3,689.8 1146.2,645.0 1190.8,645.0 1190.8,721.6 1173.0,766.4 1128.3,766.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1128.3,766.4 1146.2,721.6 1190.8,721.6 1190.8,730.6 1173.0,775.4 1128.3,775.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1173.0,689.8 1190.8,645.0 1235.5,645.0 1235.5,721.6 1217.6,766.4 1173.0,766.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1173.0,766.4 1190.8,721.6 1235.5,721.6 1235.5,730.6 1217.6,775.4 1173.0,775.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1217.6,689.8 1235.5,645.0 1280.1,645.0 1280.1,721.6 1262.3,766.4 1217.6,766.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1217.6,766.4 1235.5,721.6 1280.1,721.6 1280.1,730.6 1262.3,775.4 1217.6,775.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1262.3,689.8 1280.1,645.0 1324.7,645.0 1324.7,721.6 1306.9,766.4 1262.3,766.4" fill="#2f3733" opacity="0.26"/>
+<polygon points="1262.3,766.4 1280.1,721.6 1324.7,721.6 1324.7,730.6 1306.9,775.4 1262.3,775.4" fill="#2f3733" opacity="0.26"/>
+<rect x="994.4" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="994.4" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1039.1" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1039.1" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1083.7" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1083.7" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1128.3" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1128.3" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1173.0" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1173.0" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1217.6" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1217.6" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1262.3" y="689.8" width="44.6" height="76.6" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+<rect x="1262.3" y="766.4" width="44.6" height="9.0" fill="#dcdcda" stroke="#141414" stroke-width="0.8"/>
+</g>
+<rect x="949.5" y="634.0" width="388.7" height="178.0" fill="none" stroke="#8a8a8a" stroke-width="0.6"/>
+<text x="949.5" y="608.0" font-size="11.5" fill="#141414" text-anchor="start" font-weight="800">21 юни · 17:00</text>
+<text x="949.5" y="622.0" font-size="9" fill="#5a5a5a" text-anchor="start" font-weight="400">слънце 42° над хоризонта, азимут 265°</text>
+<line x1="1304.2" y1="616.0" x2="1311.6" y2="597.4" stroke="#b86b0c" stroke-width="1.6"/>
+<circle cx="1304.2" cy="616.0" r="2.6" fill="#b86b0c"/>
+<text x="60.0" y="896.0" font-size="13" fill="#141414" text-anchor="start" font-weight="800">Пряко слънце в двора, на тревата</text>
+<text x="60.0" y="922.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">двор</text>
+<text x="240.0" y="922.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">21 декември</text>
+<text x="360.0" y="922.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">20 март</text>
+<text x="480.0" y="922.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">21 юни</text>
+<line x1="60.0" y1="927.0" x2="600.0" y2="927.0" stroke="#5a5a5a" stroke-width="0.6"/>
+<text x="60.0" y="942.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 1</text>
+<text x="240.0" y="942.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">6,0 ч</text>
+<text x="360.0" y="942.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="480.0" y="942.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">9,6 ч</text>
+<text x="60.0" y="957.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 2</text>
+<text x="240.0" y="957.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">6,0 ч</text>
+<text x="360.0" y="957.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="480.0" y="957.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">9,6 ч</text>
+<text x="60.0" y="973.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 3</text>
+<text x="240.0" y="973.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">6,0 ч</text>
+<text x="360.0" y="973.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="480.0" y="973.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">9,6 ч</text>
+<text x="60.0" y="988.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 4</text>
+<text x="240.0" y="988.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">6,0 ч</text>
+<text x="360.0" y="988.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="480.0" y="988.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">9,6 ч</text>
+<text x="60.0" y="1004.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 5</text>
+<text x="240.0" y="1004.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">6,2 ч</text>
+<text x="360.0" y="1004.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">8,2 ч</text>
+<text x="480.0" y="1004.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">9,6 ч</text>
+<text x="60.0" y="1019.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 6</text>
+<text x="240.0" y="1019.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">6,7 ч</text>
+<text x="360.0" y="1019.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">8,2 ч</text>
+<text x="480.0" y="1019.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">9,6 ч</text>
+<text x="60.0" y="1035.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 7</text>
+<text x="240.0" y="1035.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="360.0" y="1035.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">9,6 ч</text>
+<text x="480.0" y="1035.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">9,6 ч</text>
+<text x="60.0" y="1070.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Равен терен е допускане, не измерване: растерът от 28 м не вижда наклона на имота, а геодезическото заснемане още го няма. По наклон сенките се удължават надолу и се скъсяват нагоре.</text>
+<text x="60.0" y="1086.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Часовете в таблицата са срещу терена И сградите, премерени в средата на всеки двор, на тревата.</text>
+<text x="60.0" y="1102.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Сянка, която излиза извън имота, пада върху съседните ниви и не се чертае тук.</text>
+<text x="60.0" y="1118.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Без дървета, без съседни имоти, без стъклената стая на покрива. VERIFY.</text>
+</g>
+</svg>

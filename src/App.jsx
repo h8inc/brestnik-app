@@ -171,6 +171,7 @@ export default function App() {
         <nav className="navlinks">
           {NAV.map(([id, label]) => <a key={id} href={"#" + id}>{label}</a>)}
           <a href="./gallery.html">Галерия ↗</a>
+          <a href="./28-20/index.html">Имотът ↗</a>
         </nav>
       </header>
 

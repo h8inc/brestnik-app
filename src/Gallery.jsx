@@ -132,6 +132,7 @@ export default function Gallery() {
         <div style={{ display: "flex", alignItems: "baseline", gap: 12, flexWrap: "wrap" }}>
           <h1 style={{ margin: 0, fontSize: 26 }}>Брестник · Етажни планове през времето</h1>
           <a href="./index.html" style={{ fontFamily: "ui-monospace, monospace", fontSize: 13, color: "#B23A2E" }}>← обратно към приложението</a>
+          <a href="./28-20/index.html" style={{ fontFamily: "ui-monospace, monospace", fontSize: 13, color: "#B23A2E" }}>Имотът ↗</a>
         </div>
         <p style={{ fontFamily: "ui-monospace, monospace", fontSize: 13, color: "#555", margin: "8px 0 0" }}>
           {GENS.length} поколения × {COLS.length} плана. Снапшоти от git (точни копия на plans.js); текущото е „работно дърво". Числата са работни [за потвърждение].

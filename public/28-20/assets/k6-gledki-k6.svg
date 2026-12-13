@@ -1,0 +1,537 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="844" viewBox="0 0 1600 844">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+<text x="60.0" y="44.0" font-size="19" fill="#141414" text-anchor="start" font-weight="800">6 редови къщи по 200 м² · какво вижда всяко жилище</text>
+<text x="60.0" y="66.0" font-size="11.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Теренът (AWS Terrarium, ≈ 28 м/пиксел) плюс самите сгради от bh.site. Окото е на 1,50 м над пода, на 0,30 м извън фасадата; на партера — в края на конзолата.</text>
+<text x="60.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">жилище</text>
+<text x="165.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">етаж</text>
+<text x="215.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">страна</text>
+<text x="275.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">отворен поглед</text>
+<text x="390.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">съседите пред теб</text>
+<text x="510.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">билото на юг</text>
+<text x="635.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">билото на югозапад</text>
+<text x="760.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">билото на югоизток</text>
+<text x="885.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">хоризонтът на север</text>
+<text x="1010.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">Пловдив</text>
+<text x="1135.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">Асеновград</text>
+<text x="1260.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">слънце 21.12</text>
+<text x="1370.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">слънце 20.03</text>
+<text x="1480.0" y="110.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="700">слънце 21.06</text>
+<line x1="60" y1="115.0" x2="1540.0" y2="115.0" stroke="#5a5a5a" stroke-width="0.6"/>
+<text x="60.0" y="130.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 1</text>
+<text x="165.0" y="130.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="130.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="130.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 98 % чисти</text>
+<text x="390.0" y="130.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="130.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="130.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="130.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="130.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="130.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="130.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="130.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="130.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">4,9 ч (−6,9)</text>
+<text x="1480.0" y="130.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−7,8)</text>
+<text x="60.0" y="145.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 1</text>
+<text x="165.0" y="145.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="145.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="145.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 98 % чисти</text>
+<text x="390.0" y="145.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="145.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="145.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="145.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="145.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="145.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="145.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="145.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,6 ч (−2,5)</text>
+<text x="1370.0" y="145.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−4,6)</text>
+<text x="1480.0" y="145.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−6,7)</text>
+<text x="60.0" y="161.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 1</text>
+<text x="165.0" y="161.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="161.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="161.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 98 % чисти</text>
+<text x="390.0" y="161.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="161.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="161.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="161.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="161.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="161.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="161.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="161.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="161.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,2 ч (−6,7)</text>
+<text x="1480.0" y="161.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,5 ч (−7,6)</text>
+<text x="60.0" y="176.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 1</text>
+<text x="165.0" y="176.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="176.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="176.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 98 % чисти</text>
+<text x="390.0" y="176.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="176.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="176.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="176.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="176.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="176.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="176.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="176.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,7 ч (−2,4)</text>
+<text x="1370.0" y="176.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,4 ч (−4,5)</text>
+<text x="1480.0" y="176.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,7 ч (−6,4)</text>
+<text x="60.0" y="192.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 1</text>
+<text x="165.0" y="192.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="215.0" y="192.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="275.0" y="192.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">360° · 100 % чисти</text>
+<text x="390.0" y="192.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">-1°</text>
+<text x="510.0" y="192.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="192.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="192.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="192.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="192.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="192.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="192.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="1370.0" y="192.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">11,9 ч</text>
+<text x="1480.0" y="192.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">15,2 ч</text>
+<text x="60.0" y="207.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 1</text>
+<text x="165.0" y="207.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="215.0" y="207.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор (терен)</text>
+<text x="275.0" y="207.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">266° · 86 % чисти</text>
+<text x="390.0" y="207.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+50°</text>
+<text x="510.0" y="207.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="207.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="207.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="207.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="207.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="207.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="207.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">6,2 ч (−1,9)</text>
+<text x="1370.0" y="207.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−3,5)</text>
+<text x="1480.0" y="207.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">10,0 ч (−4,9)</text>
+<line x1="60" y1="212.0" x2="1540.0" y2="212.0" stroke="#e2e2de" stroke-width="0.6"/>
+<text x="60.0" y="223.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 2</text>
+<text x="165.0" y="223.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="223.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="223.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="223.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="223.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="223.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="223.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="223.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="223.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="223.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="223.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="223.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">4,9 ч (−6,9)</text>
+<text x="1480.0" y="223.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−7,8)</text>
+<text x="60.0" y="238.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 2</text>
+<text x="165.0" y="238.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="238.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="238.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 97 % чисти</text>
+<text x="390.0" y="238.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="238.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="238.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="238.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="238.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="238.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="238.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="238.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,6 ч (−2,5)</text>
+<text x="1370.0" y="238.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−4,6)</text>
+<text x="1480.0" y="238.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−6,7)</text>
+<text x="60.0" y="254.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 2</text>
+<text x="165.0" y="254.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="254.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="254.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="254.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="254.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="254.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="254.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="254.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="254.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="254.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="254.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="254.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,2 ч (−6,6)</text>
+<text x="1480.0" y="254.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,5 ч (−7,6)</text>
+<text x="60.0" y="269.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 2</text>
+<text x="165.0" y="269.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="269.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="269.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 97 % чисти</text>
+<text x="390.0" y="269.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="269.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="269.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="269.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="269.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="269.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="269.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="269.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,7 ч (−2,4)</text>
+<text x="1370.0" y="269.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,4 ч (−4,5)</text>
+<text x="1480.0" y="269.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,7 ч (−6,4)</text>
+<text x="60.0" y="285.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 2</text>
+<text x="165.0" y="285.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="215.0" y="285.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="275.0" y="285.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">360° · 100 % чисти</text>
+<text x="390.0" y="285.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">-2°</text>
+<text x="510.0" y="285.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="285.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="285.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="285.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="285.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="285.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="285.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="1370.0" y="285.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">11,9 ч</text>
+<text x="1480.0" y="285.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">15,2 ч</text>
+<text x="60.0" y="300.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 2</text>
+<text x="165.0" y="300.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="215.0" y="300.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор (терен)</text>
+<text x="275.0" y="300.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">266° · 76 % чисти</text>
+<text x="390.0" y="300.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+50°</text>
+<text x="510.0" y="300.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="300.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="300.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="300.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="300.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="300.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="300.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">6,2 ч (−1,9)</text>
+<text x="1370.0" y="300.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−3,5)</text>
+<text x="1480.0" y="300.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">10,0 ч (−4,9)</text>
+<line x1="60" y1="305.0" x2="1540.0" y2="305.0" stroke="#e2e2de" stroke-width="0.6"/>
+<text x="60.0" y="316.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 3</text>
+<text x="165.0" y="316.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="316.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="316.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="316.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="316.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="316.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="316.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="316.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="316.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="316.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="316.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="316.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">4,9 ч (−6,9)</text>
+<text x="1480.0" y="316.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−7,8)</text>
+<text x="60.0" y="331.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 3</text>
+<text x="165.0" y="331.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="331.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="331.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="331.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="331.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="331.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="331.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="331.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="331.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="331.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="331.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,6 ч (−2,5)</text>
+<text x="1370.0" y="331.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−4,6)</text>
+<text x="1480.0" y="331.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−6,7)</text>
+<text x="60.0" y="347.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 3</text>
+<text x="165.0" y="347.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="347.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="347.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="347.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="347.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="347.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="347.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="347.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="347.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="347.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="347.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="347.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,2 ч (−6,6)</text>
+<text x="1480.0" y="347.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,5 ч (−7,6)</text>
+<text x="60.0" y="362.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 3</text>
+<text x="165.0" y="362.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="362.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="362.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="362.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="362.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="362.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="362.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="362.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="362.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="362.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="362.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,7 ч (−2,4)</text>
+<text x="1370.0" y="362.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,4 ч (−4,5)</text>
+<text x="1480.0" y="362.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,7 ч (−6,4)</text>
+<text x="60.0" y="378.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 3</text>
+<text x="165.0" y="378.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="215.0" y="378.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="275.0" y="378.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">360° · 100 % чисти</text>
+<text x="390.0" y="378.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">-2°</text>
+<text x="510.0" y="378.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="378.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="378.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="378.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="378.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="378.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="378.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="1370.0" y="378.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">11,9 ч</text>
+<text x="1480.0" y="378.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">15,2 ч</text>
+<text x="60.0" y="393.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 3</text>
+<text x="165.0" y="393.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="215.0" y="393.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор (терен)</text>
+<text x="275.0" y="393.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">266° · 75 % чисти</text>
+<text x="390.0" y="393.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+50°</text>
+<text x="510.0" y="393.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="393.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="393.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="393.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="393.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="393.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="393.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">6,2 ч (−1,9)</text>
+<text x="1370.0" y="393.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−3,5)</text>
+<text x="1480.0" y="393.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">10,0 ч (−4,9)</text>
+<line x1="60" y1="398.0" x2="1540.0" y2="398.0" stroke="#e2e2de" stroke-width="0.6"/>
+<text x="60.0" y="409.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 4</text>
+<text x="165.0" y="409.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="409.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="409.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="409.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="409.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="409.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="409.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="409.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="409.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="409.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="409.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="409.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">4,9 ч (−6,9)</text>
+<text x="1480.0" y="409.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−7,8)</text>
+<text x="60.0" y="424.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 4</text>
+<text x="165.0" y="424.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="424.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="424.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="424.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="424.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="424.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="424.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="424.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="424.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="424.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="424.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,6 ч (−2,5)</text>
+<text x="1370.0" y="424.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−4,6)</text>
+<text x="1480.0" y="424.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−6,7)</text>
+<text x="60.0" y="440.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 4</text>
+<text x="165.0" y="440.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="440.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="440.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="440.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="440.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="440.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="440.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="440.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="440.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="440.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="440.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="440.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,2 ч (−6,6)</text>
+<text x="1480.0" y="440.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,5 ч (−7,6)</text>
+<text x="60.0" y="455.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 4</text>
+<text x="165.0" y="455.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="455.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="455.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="455.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="455.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="455.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="455.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="455.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="455.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="455.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="455.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,7 ч (−2,4)</text>
+<text x="1370.0" y="455.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,4 ч (−4,5)</text>
+<text x="1480.0" y="455.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,7 ч (−6,4)</text>
+<text x="60.0" y="471.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 4</text>
+<text x="165.0" y="471.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="215.0" y="471.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="275.0" y="471.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">360° · 100 % чисти</text>
+<text x="390.0" y="471.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">-2°</text>
+<text x="510.0" y="471.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="471.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="471.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="471.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="471.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="471.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="471.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="1370.0" y="471.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">11,9 ч</text>
+<text x="1480.0" y="471.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">15,2 ч</text>
+<text x="60.0" y="486.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 4</text>
+<text x="165.0" y="486.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="215.0" y="486.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор (терен)</text>
+<text x="275.0" y="486.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">266° · 75 % чисти</text>
+<text x="390.0" y="486.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+50°</text>
+<text x="510.0" y="486.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="486.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="486.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="486.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="486.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="486.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="486.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">6,2 ч (−1,9)</text>
+<text x="1370.0" y="486.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,4 ч (−3,4)</text>
+<text x="1480.0" y="486.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">10,0 ч (−4,9)</text>
+<line x1="60" y1="491.0" x2="1540.0" y2="491.0" stroke="#e2e2de" stroke-width="0.6"/>
+<text x="60.0" y="502.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 5</text>
+<text x="165.0" y="502.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="502.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="502.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 97 % чисти</text>
+<text x="390.0" y="502.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="502.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="502.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="502.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="502.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="502.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="502.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="502.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="502.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">4,9 ч (−6,9)</text>
+<text x="1480.0" y="502.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−7,8)</text>
+<text x="60.0" y="517.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 5</text>
+<text x="165.0" y="517.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="517.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="517.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="517.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="517.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="517.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="517.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="517.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="517.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="517.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="517.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,6 ч (−2,5)</text>
+<text x="1370.0" y="517.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−4,6)</text>
+<text x="1480.0" y="517.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−6,7)</text>
+<text x="60.0" y="533.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 5</text>
+<text x="165.0" y="533.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="533.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="533.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 97 % чисти</text>
+<text x="390.0" y="533.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="533.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="533.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="533.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="533.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="533.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="533.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="533.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,8 ч (−5,3)</text>
+<text x="1370.0" y="533.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,2 ч (−6,6)</text>
+<text x="1480.0" y="533.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,5 ч (−7,6)</text>
+<text x="60.0" y="548.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 5</text>
+<text x="165.0" y="548.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="548.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="548.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 96 % чисти</text>
+<text x="390.0" y="548.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="548.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="548.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="548.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="885.0" y="548.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="548.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="548.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="548.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,7 ч (−2,4)</text>
+<text x="1370.0" y="548.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,4 ч (−4,5)</text>
+<text x="1480.0" y="548.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,7 ч (−6,4)</text>
+<text x="60.0" y="564.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 5</text>
+<text x="165.0" y="564.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="215.0" y="564.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="275.0" y="564.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">360° · 100 % чисти</text>
+<text x="390.0" y="564.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">-2°</text>
+<text x="510.0" y="564.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="564.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="564.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="564.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="564.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="564.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="564.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="1370.0" y="564.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">11,9 ч</text>
+<text x="1480.0" y="564.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">15,2 ч</text>
+<text x="60.0" y="579.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 5</text>
+<text x="165.0" y="579.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="215.0" y="579.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор (терен)</text>
+<text x="275.0" y="579.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">266° · 76 % чисти</text>
+<text x="390.0" y="579.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+50°</text>
+<text x="510.0" y="579.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="579.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="579.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="579.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="579.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="579.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="579.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">6,8 ч (−1,3)</text>
+<text x="1370.0" y="579.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,4 ч (−3,4)</text>
+<text x="1480.0" y="579.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">10,0 ч (−4,9)</text>
+<line x1="60" y1="584.0" x2="1540.0" y2="584.0" stroke="#e2e2de" stroke-width="0.6"/>
+<text x="60.0" y="595.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 6</text>
+<text x="165.0" y="595.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="595.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="595.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 98 % чисти</text>
+<text x="390.0" y="595.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="595.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="595.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="595.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="595.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="595.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="595.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="595.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,9 ч (−5,2)</text>
+<text x="1370.0" y="595.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,0 ч (−6,8)</text>
+<text x="1480.0" y="595.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−7,8)</text>
+<text x="60.0" y="610.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 6</text>
+<text x="165.0" y="610.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">1</text>
+<text x="215.0" y="610.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="610.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 98 % чисти</text>
+<text x="390.0" y="610.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+51°</text>
+<text x="510.0" y="610.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="610.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="610.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="610.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="610.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="610.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="610.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,8 ч (−2,3)</text>
+<text x="1370.0" y="610.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,2 ч (−4,6)</text>
+<text x="1480.0" y="610.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,3 ч (−6,7)</text>
+<text x="60.0" y="626.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 6</text>
+<text x="165.0" y="626.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="626.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">алея</text>
+<text x="275.0" y="626.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 98 % чисти</text>
+<text x="390.0" y="626.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="626.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="635.0" y="626.0" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="760.0" y="626.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="626.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="626.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">скрит зад терена</text>
+<text x="1135.0" y="626.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="626.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2,9 ч (−5,2)</text>
+<text x="1370.0" y="626.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,2 ч (−6,6)</text>
+<text x="1480.0" y="626.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,5 ч (−7,6)</text>
+<text x="60.0" y="641.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 6</text>
+<text x="165.0" y="641.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">2</text>
+<text x="215.0" y="641.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="275.0" y="641.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">188° · 98 % чисти</text>
+<text x="390.0" y="641.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+28°</text>
+<text x="510.0" y="641.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="641.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="641.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="641.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="641.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="641.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1260.0" y="641.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">5,8 ч (−2,3)</text>
+<text x="1370.0" y="641.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">7,4 ч (−4,5)</text>
+<text x="1480.0" y="641.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,7 ч (−6,4)</text>
+<text x="60.0" y="657.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 6</text>
+<text x="165.0" y="657.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="215.0" y="657.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">покрив</text>
+<text x="275.0" y="657.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">360° · 100 % чисти</text>
+<text x="390.0" y="657.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">-2°</text>
+<text x="510.0" y="657.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="657.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="657.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="657.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1010.0" y="657.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1135.0" y="657.0" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="657.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="1370.0" y="657.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">11,9 ч</text>
+<text x="1480.0" y="657.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">15,2 ч</text>
+<text x="60.0" y="672.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="700">КЪЩА 6</text>
+<text x="165.0" y="672.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор</text>
+<text x="215.0" y="672.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">двор (терен)</text>
+<text x="275.0" y="672.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">266° · 86 % чисти</text>
+<text x="390.0" y="672.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">+50°</text>
+<text x="510.0" y="672.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="635.0" y="672.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="760.0" y="672.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="885.0" y="672.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1010.0" y="672.5" font-size="9.5" fill="#b8312f" text-anchor="start" font-weight="400">скрит зад реда</text>
+<text x="1135.0" y="672.5" font-size="9.5" fill="#141414" text-anchor="start" font-weight="400">видим</text>
+<text x="1260.0" y="672.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">8,1 ч</text>
+<text x="1370.0" y="672.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">9,8 ч (−2,0)</text>
+<text x="1480.0" y="672.5" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">10,0 ч (−4,9)</text>
+<text x="60.0" y="714.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">„Отворен поглед“ — колко градуса от 360° прозорецът изобщо гледа (другото е собствената стена зад него)</text>
+<text x="60.0" y="730.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">   и каква част от тях е чиста от съседна сграда. „Съседите пред теб“ е най-високият ъгъл, който вдига чужда сграда.</text>
+<text x="60.0" y="746.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Съседните имоти не са в сметката: те са ниви и никой не знае какво ще се построи на тях.</text>
+<text x="60.0" y="762.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Стъклената стая на покрива не е пречка в сметката — малка е; конзолният наклон отгоре също не е.</text>
+<text x="60.0" y="778.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Часовете са пряко слънце по местно време, срещу терена И сградите; в скоби е колкото редът отнема от тях.</text>
+<text x="60.0" y="794.0" font-size="9.5" fill="#5a5a5a" text-anchor="start" font-weight="400">Без дървета, без геодезическо заснемане. VERIFY.</text>
+</g>
+</svg>
